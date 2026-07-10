@@ -294,6 +294,320 @@ em { color: var(--blue); font-style: italic; }
       <section id="now" class="now-section" aria-labelledby="now-title">
         <div class="now-panel">
           <div><p class="eyebrow"><span></span>此刻正在想</p><h2 id="now-title">保持一点<br /><em>未完成。</em></h2></div>
+          <div class="now-copy"><p>我享受正在发生的过程：一个刚被提出的问题、一段还没有答案的对话，以及下一次可能改变方向的尝试。</p><div class="interest-list" aria-label="当前兴趣"><span>人工智能与人的协作</span><span>有温度的系统</span><span>日常里的灵感</span></div></div>
+          <div class="scribble" aria-hidden="true">✳</div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section" aria-labelledby="contact-title">
+        <div class="section-label">03 / 联系</div>
+        <div class="contact-content">
+          <h2 id="contact-title">也许下一段<br /><em>对话，从这里开始。</em></h2>
+          <p>如果你也想把一个还不够清楚的想法，做得更真实一些，欢迎通过你喜欢的方式找到我。</p>
+          <div class="contact-placeholder" aria-label="联系方式"><span>yanboyuan9@gmail.com</span><i></i><span>15208339857</span></div>
+        </div>
+      </section>
+
+      <footer class="site-footer"><span>袁彦博 / 思考与成长</span><a href="#top">回到顶部 ↑</a></footer>
+    </main>
+  </body>
+</html>
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="袁彦博的个人主页：把好奇心，做成有用的事。" />
+    <meta property="og:title" content="袁彦博 · 个人主页" />
+    <meta property="og:description" content="把好奇心，做成有用的事。" />
+    <title>袁彦博 · 个人主页</title>
+    <style>:root {
+  --paper: #f5f1e8;
+  --ink: #162746;
+  --blue: #2458f5;
+  --coral: #fc6e4f;
+  --line: rgba(22, 39, 70, 0.18);
+  --sans: Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --serif: Georgia, "Songti SC", "STSong", serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.page-shell { overflow: hidden; }
+
+.site-nav,
+.hero,
+.about-section,
+.principles-section,
+.now-section,
+.contact-section,
+.site-footer {
+  width: min(100%, 1440px);
+  margin: 0 auto;
+  padding-left: clamp(24px, 5.2vw, 76px);
+  padding-right: clamp(24px, 5.2vw, 76px);
+}
+
+.site-nav {
+  height: 94px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+
+.wordmark {
+  width: max-content;
+  font: 700 clamp(26px, 2.1vw, 34px)/1 var(--serif);
+  letter-spacing: -0.08em;
+}
+
+.wordmark-dot { color: var(--coral); }
+
+.nav-links { display: flex; align-items: center; gap: clamp(22px, 3vw, 43px); }
+
+.nav-links a,
+.nav-status,
+.section-label,
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.nav-links a { transition: color 180ms ease; }
+.nav-links a:hover { color: var(--blue); }
+.nav-status { justify-self: end; color: rgba(22, 39, 70, 0.66); }
+
+.hero {
+  min-height: 684px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(42px, 8vw, 140px);
+  align-items: center;
+  padding-top: 76px;
+  padding-bottom: 84px;
+}
+
+.eyebrow { display: flex; align-items: center; gap: 9px; margin: 0 0 23px; color: rgba(22, 39, 70, 0.68); }
+.eyebrow span { width: 8px; height: 8px; border-radius: 999px; background: var(--coral); display: inline-block; }
+
+h1, h2, h3, p { margin-top: 0; }
+
+.hero h1 {
+  max-width: 690px;
+  margin-bottom: 27px;
+  font: 400 clamp(47px, 5.55vw, 80px)/0.99 var(--serif);
+  letter-spacing: -0.07em;
+}
+
+em { color: var(--blue); font-style: italic; }
+
+.hero-intro {
+  margin-bottom: 39px;
+  color: rgba(22, 39, 70, 0.74);
+  font-size: clamp(14px, 1.28vw, 17px);
+  line-height: 1.86;
+}
+
+.round-link {
+  width: 126px;
+  height: 126px;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  transition: transform 220ms ease, background 220ms ease;
+}
+.round-link:hover { background: var(--ink); transform: rotate(-9deg); }
+.round-link span:last-child { font-size: 20px; line-height: 1; }
+
+.hero-art {
+  position: relative;
+  min-height: 464px;
+  overflow: hidden;
+  border: 1.5px solid var(--ink);
+  background: #d9e5ff;
+}
+
+.art-stamp {
+  position: absolute;
+  z-index: 3;
+  top: 21px;
+  left: 22px;
+  padding: 8px 10px;
+  border: 1px solid rgba(22, 39, 70, 0.8);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.art-orbit { position: absolute; border: 1.5px solid var(--ink); border-radius: 50%; }
+.orbit-one { width: 570px; height: 570px; top: -174px; right: -214px; }
+.orbit-two { width: 405px; height: 405px; bottom: -224px; left: -166px; }
+.art-sun { position: absolute; width: 82px; height: 82px; border-radius: 50%; top: 80px; right: 89px; background: var(--coral); }
+.art-moon { position: absolute; width: 266px; height: 266px; border-radius: 50%; right: -41px; bottom: -51px; background: var(--blue); }
+.art-name { position: absolute; z-index: 2; bottom: 29px; left: 46px; font: 400 clamp(190px, 20vw, 280px)/0.7 var(--serif); letter-spacing: -0.12em; color: var(--ink); }
+.art-caption { position: absolute; z-index: 2; right: 22px; bottom: 20px; margin: 0; color: white; font-size: 10px; font-weight: 700; line-height: 1.35; letter-spacing: 0.12em; text-align: right; }
+
+.about-section {
+  display: grid;
+  grid-template-columns: minmax(130px, 0.32fr) 1fr;
+  gap: 60px;
+  padding-top: 102px;
+  padding-bottom: 110px;
+  border-top: 1px solid var(--line);
+}
+
+.section-label { padding-top: 9px; color: rgba(22, 39, 70, 0.63); }
+.about-content { max-width: 878px; }
+.about-kicker { margin-bottom: 17px; color: var(--coral); font-size: 13px; font-weight: 700; }
+.about-content h2, .principles-heading h2, .now-panel h2, .contact-content h2 { font: 400 clamp(35px, 4.1vw, 61px)/1.12 var(--serif); letter-spacing: -0.065em; }
+.about-content h2 { margin-bottom: 47px; }
+.about-note { max-width: 572px; display: grid; grid-template-columns: 28px 1fr; gap: 15px; padding-top: 22px; border-top: 1px solid var(--line); }
+.note-mark { color: var(--blue); font-size: 19px; line-height: 1; }
+.about-note p { margin-bottom: 0; color: rgba(22, 39, 70, 0.76); font-size: 15px; line-height: 1.8; }
+
+.principles-section { padding-top: 102px; padding-bottom: 116px; border-top: 1px solid var(--line); }
+.principles-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 30px; margin-bottom: 43px; }
+.principles-heading h2 { max-width: 646px; margin: 0; }
+.principles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.principle-card { position: relative; min-height: 282px; display: flex; flex-direction: column; padding: 25px; background: #e5ebff; border: 1px solid rgba(22, 39, 70, 0.4); transition: transform 180ms ease, background 180ms ease; }
+.principle-card:nth-child(2) { background: var(--coral); }
+.principle-card:nth-child(3) { background: #d7dfba; }
+.principle-card:hover { transform: translateY(-6px); background: #fffdf7; }
+.principle-index { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; }
+.principle-card h3 { margin: auto 0 9px; font: 400 clamp(29px, 2.8vw, 40px)/1 var(--serif); letter-spacing: -0.06em; }
+.principle-card p { max-width: 260px; margin-bottom: 0; font-size: 14px; line-height: 1.7; color: rgba(22, 39, 70, 0.75); }
+.card-arrow { position: absolute; top: 22px; right: 23px; font-size: 23px; }
+
+.now-section { padding-top: 0; padding-bottom: 115px; }
+.now-panel { position: relative; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 60px; align-items: end; padding: clamp(40px, 6vw, 83px); overflow: hidden; background: var(--ink); color: var(--paper); }
+.now-panel .eyebrow { color: rgba(245, 241, 232, 0.66); }
+.now-panel h2 { margin: 0; }
+.now-panel em { color: #8ca7ff; }
+.now-copy { max-width: 420px; justify-self: end; }
+.now-copy > p { margin-bottom: 26px; color: rgba(245, 241, 232, 0.78); font-size: 15px; line-height: 1.85; }
+.interest-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.interest-list span { padding: 8px 11px; border: 1px solid rgba(245, 241, 232, 0.35); border-radius: 999px; font-size: 12px; }
+.scribble { position: absolute; right: -14px; top: -55px; color: var(--coral); font-size: 160px; transform: rotate(17deg); }
+
+.contact-section { display: grid; grid-template-columns: minmax(130px, 0.32fr) 1fr; gap: 60px; padding-top: 12px; padding-bottom: 125px; }
+.contact-content { max-width: 770px; }
+.contact-content h2 { margin-bottom: 24px; }
+.contact-content p { max-width: 430px; margin-bottom: 31px; color: rgba(22, 39, 70, 0.7); font-size: 15px; line-height: 1.8; }
+.contact-placeholder { width: max-content; max-width: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-bottom: 11px; border-bottom: 2px solid var(--ink); font-size: clamp(16px, 1.6vw, 21px); font-weight: 700; letter-spacing: -0.03em; }
+.contact-placeholder i { width: 6px; height: 6px; border-radius: 50%; background: var(--coral); }
+
+.site-footer { min-height: 75px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); color: rgba(22, 39, 70, 0.65); font-size: 10px; font-weight: 700; letter-spacing: 0.09em; }
+.site-footer a { transition: color 180ms ease; }
+.site-footer a:hover { color: var(--blue); }
+
+@media (max-width: 780px) {
+  .site-nav { height: 72px; grid-template-columns: 1fr auto; }
+  .nav-status { display: none; }
+  .nav-links { gap: 18px; }
+  .nav-links a { font-size: 10px; }
+  .hero { min-height: auto; grid-template-columns: 1fr; gap: 43px; padding-top: 56px; padding-bottom: 62px; }
+  .hero h1 { font-size: clamp(45px, 13.5vw, 68px); }
+  .desktop-break { display: none; }
+  .hero-intro { max-width: 370px; line-height: 1.75; }
+  .round-link { width: 104px; height: 104px; }
+  .hero-art { min-height: 365px; }
+  .art-name { bottom: 22px; left: 38px; font-size: 205px; }
+  .art-sun { width: 66px; height: 66px; top: 59px; right: 56px; }
+  .art-caption { right: 16px; bottom: 16px; font-size: 9px; }
+  .about-section, .contact-section { grid-template-columns: 1fr; gap: 23px; padding-top: 67px; padding-bottom: 73px; }
+  .section-label { padding-top: 0; }
+  .about-content h2 { margin-bottom: 34px; }
+  .principles-section { padding-top: 67px; padding-bottom: 75px; }
+  .principles-heading { display: block; margin-bottom: 28px; }
+  .principles-heading .section-label { margin-bottom: 24px; }
+  .principles-grid { grid-template-columns: 1fr; gap: 11px; }
+  .principle-card { min-height: 215px; }
+  .now-section { padding-bottom: 75px; }
+  .now-panel { grid-template-columns: 1fr; gap: 36px; padding: 41px 28px; }
+  .now-copy { justify-self: start; }
+  .scribble { right: -22px; top: -49px; font-size: 125px; }
+  .contact-content h2 { margin-bottom: 21px; }
+  .site-footer { min-height: 72px; gap: 18px; font-size: 9px; }
+}
+
+@media (max-width: 390px) {
+  .nav-links { gap: 12px; }
+  .nav-links a { font-size: 9px; }
+  .site-footer span { max-width: 160px; line-height: 1.45; }
+}
+</style>
+  </head>
+  <body>
+    <main id="top" class="page-shell">
+      <nav class="site-nav" aria-label="主导航">
+        <a class="wordmark" href="#top" aria-label="回到首页">袁</a>
+        <div class="nav-links">
+          <a href="#about">关于</a>
+          <a href="#now">现在</a>
+          <a href="#contact">联系</a>
+        </div>
+        <span class="nav-status">个人主页 / 2026</span>
+      </nav>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span>你好，很高兴认识你</p>
+          <h1 id="hero-title">我是 <em>袁彦博</em>。<br />把好奇心，做成<br class="desktop-break" />有用的事。</h1>
+          <p class="hero-intro">我喜欢观察问题、拆解复杂性，并把一个念头慢慢变成<br class="desktop-break" />能被理解、被使用、被记住的体验。</p>
+          <a class="round-link" href="#about"><span>认识我</span><span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="袁彦博的个人标识">
+          <div class="art-stamp">袁 / 壹</div>
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div><div class="art-moon"></div>
+          <div class="art-name">袁</div>
+          <p class="art-caption">保持好奇<br />继续向前</p>
+        </div>
+      </section>
+
+      <section id="about" class="about-section" aria-labelledby="about-title">
+        <div class="section-label">01 / 关于我</div>
+        <div class="about-content">
+          <p class="about-kicker">我相信，好的工作从一个好问题开始。</p>
+          <h2 id="about-title">一个不急着给自己下定义，<br />但始终愿意向前走的人。</h2>
+          <div class="about-note"><span class="note-mark">✦</span><p>对我来说，持续学习不是把世界装进脑袋里，而是保持开放，在每一次尝试里更接近自己想做的事。</p></div>
+        </div>
+      </section>
+
+      <section class="principles-section" aria-labelledby="principles-title">
+        <div class="principles-heading"><div class="section-label">02 / 我在意的事</div><h2 id="principles-title">让想法落地的三种方式。</h2></div>
+        <div class="principles-grid">
+          <article class="principle-card"><span class="principle-index">01</span><h3>观察</h3><p>从细微处发现真正的问题，也保留对日常的感受力。</p><span class="card-arrow" aria-hidden="true">↗</span></article>
+          <article class="principle-card"><span class="principle-index">02</span><h3>连接</h3><p>让逻辑、直觉与人的需要，在同一张桌子上相遇。</p><span class="card-arrow" aria-hidden="true">↗</span></article>
+          <article class="principle-card"><span class="principle-index">03</span><h3>完成</h3><p>把模糊的念头，一步步做成清楚、可靠的体验。</p><span class="card-arrow" aria-hidden="true">↗</span></article>
+        </div>
+      </section>
+
+      <section id="now" class="now-section" aria-labelledby="now-title">
+        <div class="now-panel">
+          <div><p class="eyebrow"><span></span>此刻正在想</p><h2 id="now-title">保持一点<br /><em>未完成。</em></h2></div>
           <div class="now-copy"><p>我享受正在发生的过程：一个刚被提出的问题、一段还没有答案的对话，以及下一次可能改变方向的尝试。</p><div class="interest-list" aria-label="当前兴趣"><span>AI 与人的协作</span><span>有温度的系统</span><span>日常里的灵感</span></div></div>
           <div class="scribble" aria-hidden="true">✳</div>
         </div>
